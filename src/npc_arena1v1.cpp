@@ -9,6 +9,7 @@
 
 #include "ScriptMgr.h"
 #include "ArenaTeamMgr.h"
+#include "DatabaseEnv.h"
 #include "DisableMgr.h"
 #include "BattlegroundMgr.h"
 #include "Battleground.h"
