@@ -373,7 +373,6 @@ bool npc_1v1arena::JoinQueueArena(Player* player, Creature* /* me */, bool isRat
     BattlegroundQueue& bgQueue = sBattlegroundMgr->GetBattlegroundQueue(bgQueueTypeId);
     BattlegroundTypeId bgTypeId = BATTLEGROUND_AA;
 
-    bg->SetRated(isRated);
     bg->SetMaxPlayersPerTeam(1);
 
     GroupQueueInfo* ginfo = bgQueue.AddGroup(player, nullptr, bgTypeId, bracketEntry, arenatype, isRated != 0, false, arenaRating, matchmakerRating, ateamId, 0);
